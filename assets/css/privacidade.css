@@ -1,0 +1,52 @@
+/* EcoFuel: página de política de privacidade (usa os tokens de style.css) */
+
+.voltar {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+  color: var(--folha);
+  text-underline-offset: 3px;
+}
+
+.politica {
+  flex: 1;
+  width: 100%;
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 2.5rem;
+}
+
+.politica h1 { margin-bottom: 1.25rem; }
+
+.politica h2 {
+  margin: 2rem 0 .5rem;
+  font-family: var(--cond);
+  font-weight: 700;
+  font-size: 1.6rem;
+  line-height: 1.15;
+  color: var(--folha);
+}
+
+.politica p, .politica li { max-width: 66ch; }
+.politica p { margin: 0 0 1rem; }
+.politica ul { margin: 0 0 1rem; padding-left: 1.2rem; }
+.politica li { margin-bottom: .6rem; }
+.politica a { color: var(--folha); text-underline-offset: 2px; }
+
+.resumo {
+  font-size: 1.2rem;
+  line-height: 1.45;
+  padding: 1rem 1.1rem;
+  background: var(--papel);
+  border-left: 6px solid var(--bomba);
+  border-radius: 0 var(--raio) var(--raio) 0;
+}
+
+.atualizacao {
+  margin-top: 2.5rem !important;
+  padding-top: 1rem;
+  border-top: 1px solid var(--linha);
+  font-size: .95rem;
+  color: var(--tinta-suave);
+}
